@@ -8,8 +8,7 @@
 ## 🔗 Project Links & Media
 * **YouTube Visualizations**: Watch full-length crystal growth animations on the [@AxiomGridSnowflakeChione2026](https://www.youtube.com/@AxiomGridSnowflakeChione2026) channel.
 * **Repository Outputs**: Raw MP4 animations and high-resolution static images are available inside the [`results/` directory](https://github.com/axiomgrid/snowflake-chione-2026/tree/main/results).
-* **GitHub Pages Dashboards**: Interactive data viewers and tools are hosted at [axiomgrid.github.io/snowflake-chione-2026](https://axiomgrid.github.io/snowflake-chione-2026/).
-    * Explore the **[Interactive 3D Morphospace Dashboard](https://axiomgrid.github.io/snowflake-chione-2026/viz/viz_3d.html)** to visually navigate the shape space!
+* **Report**: Report is hosted at [axiomgrid.github.io/snowflake-chione-2026](https://axiomgrid.github.io/snowflake-chione-2026/).
 
 ---
 
